@@ -1,5 +1,13 @@
 # screeps-client-proxy
 
+## 0.1.10
+
+### Patch Changes
+
+- Updated dependencies [de53d2a]
+- Updated dependencies [86db5b7]
+  - screeps-client@0.25.0
+
 ## 0.1.9
 
 ### Patch Changes
